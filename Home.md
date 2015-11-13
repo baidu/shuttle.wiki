@@ -1,4 +1,4 @@
-[shuttle - Galaxy上的Map Reduce计算框架](https://github.com/baidu/shuttle)
+[shuttle - Map Reduce计算框架](https://github.com/baidu/shuttle)
 ====
 
 Copyright 2015, Baidu, Inc.
