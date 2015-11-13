@@ -1,5 +1,3 @@
-shuttle配置
-====
 shuttle客户端使用shuttle.conf作为配置文件。
 
 ## HDFS配置
